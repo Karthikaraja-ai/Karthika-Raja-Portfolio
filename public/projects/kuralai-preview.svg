@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="KuralAI desktop web application preview">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06" />
+    </filter>
+  </defs>
+
+  <!-- Outer soft canvas -->
+  <rect width="800" height="600" fill="#EFE6D5" />
+
+  <!-- Browser window frame -->
+  <rect x="24" y="24" width="752" height="552" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#card-shadow)" />
+
+  <!-- Browser top bar -->
+  <path d="M24 40C24 31.1634 31.1634 24 40 24H760C768.837 24 776 31.1634 776 40V64H24V40Z" fill="#F1F5F9" />
+  <line x1="24" y1="64" x2="776" y2="64" stroke="#E2E8F0" stroke-width="1" />
+
+  <!-- Window controls -->
+  <circle cx="48" cy="44" r="5.5" fill="#F87171" />
+  <circle cx="66" cy="44" r="5.5" fill="#FBBF24" />
+  <circle cx="84" cy="44" r="5.5" fill="#34D399" />
+
+  <!-- URL bar -->
+  <rect x="210" y="32" width="380" height="24" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="400" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569" font-weight="500">
+    kural-ai-eta.vercel.app
+  </text>
+
+  <!-- App background -->
+  <rect x="25" y="65" width="750" height="510" rx="0" fill="url(#bg-grad)" />
+
+  <!-- App Navbar -->
+  <rect x="88" y="84" width="24" height="24" rx="6" fill="#0F172A" />
+  <path d="M95 96V96M99 92V100M103 90V102M107 94V98" stroke="#34D399" stroke-width="2" stroke-linecap="round" />
+  <text x="120" y="101" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0F172A">KuralAI</text>
+
+  <!-- Gemini API badge -->
+  <rect x="180" y="87" width="144" height="19" rx="9.5" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+  <text x="252" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#047857">
+    Gemini API (gemini-3-flash-preview)
+  </text>
+
+  <!-- Nav links -->
+  <text x="380" y="100" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#475569" font-weight="500">Features</text>
+  <text x="438" y="100" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#475569" font-weight="500">Languages</text>
+  <text x="506" y="100" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#475569" font-weight="500">How it Works</text>
+
+  <!-- Right nav actions -->
+  <text x="614" y="100" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#0F172A" font-weight="600">Sign In</text>
+  <rect x="658" y="83" width="76" height="26" rx="7" fill="#0F172A" />
+  <text x="696" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#FFFFFF">Get Started →</text>
+
+  <!-- Hero Eyebrow Pill -->
+  <rect x="276" y="152" width="248" height="24" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="400" y="168" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500" fill="#334155">
+    Designed for Indian Engineering &amp; College Students
+  </text>
+
+  <!-- Hero Headlines -->
+  <text x="400" y="220" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#0F172A" letter-spacing="-0.5">
+    Your Learning Companion.
+  </text>
+  <text x="400" y="262" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#64748B" letter-spacing="-0.5">
+    Your Language. Your World.
+  </text>
+
+  <!-- Hero Subtitle -->
+  <text x="400" y="296" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">
+    Kural bridges the language barrier for Indian students. Speak naturally, ask
+  </text>
+  <text x="400" y="315" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">
+    academic doubts, and learn complex technical concepts through tailored
+  </text>
+  <text x="400" y="334" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">
+    explanations in <tspan font-weight="600" fill="#0F172A">English</tspan>, <tspan font-weight="600" fill="#0F172A">Tamil</tspan>, and <tspan font-weight="600" fill="#0F172A">Tanglish</tspan>.
+  </text>
+
+  <!-- Hero CTA Buttons -->
+  <rect x="242" y="362" width="160" height="36" rx="8" fill="#0F172A" />
+  <text x="322" y="384" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">
+    Start Free Study Session →
+  </text>
+
+  <rect x="412" y="362" width="154" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+  <circle cx="430" cy="380" r="4" fill="#10B981" />
+  <text x="496" y="384" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">
+    Try Voice Assistant Demo
+  </text>
+
+  <!-- 4 Feature Pills -->
+  <rect x="160" y="426" width="112" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="216" y="447" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500" fill="#334155">Concept Tutor</text>
+
+  <rect x="282" y="426" width="112" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="338" y="447" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500" fill="#334155">Tanglish Support</text>
+
+  <rect x="404" y="426" width="112" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="460" y="447" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500" fill="#334155">Bilingual Voice</text>
+
+  <rect x="526" y="426" width="112" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="582" y="447" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500" fill="#334155">Saved History</text>
+
+  <!-- Section heading below -->
+  <text x="400" y="534" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="800" fill="#0F172A">
+    One Assistant. Three Natural Communication Modes.
+  </text>
+</svg>

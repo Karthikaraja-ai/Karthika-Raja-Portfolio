@@ -160,11 +160,13 @@ export const PROJECTS: ProjectItem[] = [
     contribution:
       'Built during the Scaler × Wispr Flow hackathon, developing the Python-based multilingual learning workflow supporting English, Tamil, and Tanglish.',
     relatedAchievement: 'Scaler × Wispr Flow Hackathon – Round 1 Progression',
-    technologies: ['Python', 'Multilingual AI'],
+    technologies: ['Python', 'Gemini API', 'Multilingual AI'],
     houseColor: '#FFFDF8',
     roofColor: '#1E2D4C',
     motif: 'monitoring',
+    coverImage: '/projects/kuralai-preview.svg',
     githubUrl: 'https://github.com/Karthikaraja-ai/KuralAI',
+    liveUrl: 'https://kural-ai-eta.vercel.app/',
   },
   {
     id: 'brandguard-ai',
@@ -186,6 +188,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#234E3C',
     motif: 'email',
+    coverImage: '/projects/brandguard-ai.jpg',
     githubUrl: 'https://github.com/Karthikaraja-ai/BrandGuard-AI',
     liveUrl: 'https://brand-guard-ai-chi.vercel.app',
   },
@@ -209,6 +212,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#234E3C',
     motif: 'monitoring',
+    coverImage: '/projects/credit-scoring-model.png',
     githubUrl: 'https://github.com/Karthikaraja-ai/Credit-Scoring-Model',
   },
   {
@@ -231,6 +235,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#1E2D4C',
     motif: 'email',
+    coverImage: '/projects/speech-emotion-recognition.png',
     githubUrl: 'https://github.com/Karthikaraja-ai/Speech-Emotion-Recognition',
   },
   {
@@ -253,6 +258,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#356851',
     motif: 'healthcare',
+    coverImage: '/projects/disease-prediction.png',
     githubUrl: 'https://github.com/Karthikaraja-ai/Disease-Prediction-from-Medical-Data',
   },
   {
@@ -275,6 +281,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#6D4C3D',
     motif: 'student',
+    coverImage: '/projects/handwritten-character-recognition.png',
     githubUrl: 'https://github.com/Karthikaraja-ai/Handwritten-Character-Recognition',
   },
   {
@@ -296,6 +303,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#6D4C3D',
     motif: 'student',
+    coverImage: '/projects/srelle.png',
     githubUrl: 'https://github.com/Karthikaraja-ai/srelle-store',
   },
   {
@@ -318,6 +326,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#8D634B',
     motif: 'healthcare',
+    coverImage: '/projects/mediq.webp',
   },
   {
     id: 'aihc',
@@ -339,6 +348,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#234E3C',
     motif: 'healthcare',
+    coverImage: '/projects/aihc.png',
     githubUrl: 'https://github.com/Karthikaraja-ai/AIHC',
     liveUrl: 'https://aihc-eight.vercel.app',
   },
@@ -361,7 +371,9 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#356851',
     motif: 'email',
+    coverImage: '/projects/email-spam-classifier.png',
     githubUrl: 'https://github.com/Karthikaraja-ai/Email_Spam_Classifier',
+    liveUrl: 'https://email-spam-classifier-1-zx8g.onrender.com/',
   },
   {
     id: 'student-management',
@@ -381,6 +393,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#8D634B',
     motif: 'student',
+    coverImage: '/projects/student-management.jpg',
     githubUrl: 'https://github.com/Karthikaraja-ai/Student_Management_System',
   },
   {
@@ -402,6 +415,7 @@ export const PROJECTS: ProjectItem[] = [
     houseColor: '#FFFDF8',
     roofColor: '#356851',
     motif: 'guessing',
+    coverImage: '/projects/number-guessing-game.png',
     githubUrl: 'https://github.com/Karthikaraja-ai/Number_Guessing_Game',
     liveUrl: 'https://number-guessing-game-karthika08.vercel.app',
   },
