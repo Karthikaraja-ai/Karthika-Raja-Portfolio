@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, GraduationCap, MapPin } from 'lucide-react';
+import { ArrowRight, Download, GraduationCap, MapPin } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import { useRouter } from '../router/Router';
 import WorkspaceScene from './illustrations/WorkspaceScene';
@@ -91,18 +91,31 @@ export default function WorkspaceAbout() {
                 </div>
               </div>
 
-              <div style={{ marginTop: '6px' }}>
-                <a
+              <div className="about-actions">
+                <motion.a
                   href="/freelancing"
                   className="btn-story btn-story--primary btn-story--small"
                   onClick={(e) => {
                     e.preventDefault();
                     navigate('/freelancing');
                   }}
+                  whileHover={reduce ? undefined : { y: -2, scale: 1.02 }}
+                  whileTap={reduce ? undefined : { scale: 0.98 }}
                 >
                   <span>Explore My Services</span>
                   <ArrowRight size={15} aria-hidden="true" />
-                </a>
+                </motion.a>
+
+                <motion.a
+                  href="/Karthika-Raja-Resume.pdf"
+                  download="Karthika-Raja-Resume.pdf"
+                  className="btn-story btn-story--ghost btn-story--small"
+                  whileHover={reduce ? undefined : { y: -2, scale: 1.02 }}
+                  whileTap={reduce ? undefined : { scale: 0.98 }}
+                >
+                  <Download size={15} aria-hidden="true" />
+                  <span>Download Resume</span>
+                </motion.a>
               </div>
             </div>
           </motion.div>

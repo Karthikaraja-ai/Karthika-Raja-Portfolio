@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowDown, Sparkles } from 'lucide-react';
+import { ArrowDown, Download, Sparkles } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import StoryWorldScene from './illustrations/StoryWorldScene';
 
@@ -112,6 +112,17 @@ export default function HeroWorld({ ready, onExplore }: HeroWorldProps) {
               <span>{PROFILE.ctaLabel}</span>
               <ArrowDown size={17} aria-hidden="true" />
             </motion.button>
+
+            <motion.a
+              href="/Karthika-Raja-Resume.pdf"
+              download="Karthika-Raja-Resume.pdf"
+              className="btn-story btn-story--ghost"
+              whileHover={reduce ? undefined : { y: -2, scale: 1.02 }}
+              whileTap={reduce ? undefined : { scale: 0.98 }}
+            >
+              <Download size={17} aria-hidden="true" />
+              <span>Download Resume</span>
+            </motion.a>
           </motion.div>
         </motion.div>
       </div>
