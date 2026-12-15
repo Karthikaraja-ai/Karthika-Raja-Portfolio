@@ -1,12 +1,13 @@
 import { useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowDown, Download, Sparkles } from 'lucide-react';
+import { ArrowDown, FileText, Sparkles } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import StoryWorldScene from './illustrations/StoryWorldScene';
 
 interface HeroWorldProps {
   ready: boolean;
   onExplore: () => void;
+  onOpenResume: () => void;
 }
 
 const STORY_STEPS = [
@@ -37,7 +38,7 @@ const STORY_STEPS = [
   },
 ] as const;
 
-export default function HeroWorld({ ready, onExplore }: HeroWorldProps) {
+export default function HeroWorld({ ready, onExplore, onOpenResume }: HeroWorldProps) {
   const [activeStep, setActiveStep] = useState<number>(0);
   const reduce = useReducedMotion();
 
@@ -113,16 +114,16 @@ export default function HeroWorld({ ready, onExplore }: HeroWorldProps) {
               <ArrowDown size={17} aria-hidden="true" />
             </motion.button>
 
-            <motion.a
-              href="/Karthika-Raja-Resume.pdf"
-              download="Karthika-Raja-Resume.pdf"
+            <motion.button
+              type="button"
+              onClick={onOpenResume}
               className="btn-story btn-story--ghost"
               whileHover={reduce ? undefined : { y: -2, scale: 1.02 }}
               whileTap={reduce ? undefined : { scale: 0.98 }}
             >
-              <Download size={17} aria-hidden="true" />
-              <span>Download Resume</span>
-            </motion.a>
+              <FileText size={17} aria-hidden="true" />
+              <span>View Resume</span>
+            </motion.button>
           </motion.div>
         </motion.div>
       </div>

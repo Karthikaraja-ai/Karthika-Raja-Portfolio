@@ -1,10 +1,14 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, Download, GraduationCap, MapPin } from 'lucide-react';
+import { ArrowRight, FileText, GraduationCap, MapPin } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import { useRouter } from '../router/Router';
 import WorkspaceScene from './illustrations/WorkspaceScene';
 
-export default function WorkspaceAbout() {
+interface WorkspaceAboutProps {
+  onOpenResume: () => void;
+}
+
+export default function WorkspaceAbout({ onOpenResume }: WorkspaceAboutProps) {
   const { navigate } = useRouter();
   const reduce = useReducedMotion();
 
@@ -106,16 +110,16 @@ export default function WorkspaceAbout() {
                   <ArrowRight size={15} aria-hidden="true" />
                 </motion.a>
 
-                <motion.a
-                  href="/Karthika-Raja-Resume.pdf"
-                  download="Karthika-Raja-Resume.pdf"
+                <motion.button
+                  type="button"
+                  onClick={onOpenResume}
                   className="btn-story btn-story--ghost btn-story--small"
                   whileHover={reduce ? undefined : { y: -2, scale: 1.02 }}
                   whileTap={reduce ? undefined : { scale: 0.98 }}
                 >
-                  <Download size={15} aria-hidden="true" />
-                  <span>Download Resume</span>
-                </motion.a>
+                  <FileText size={15} aria-hidden="true" />
+                  <span>View Resume</span>
+                </motion.button>
               </div>
             </div>
           </motion.div>

@@ -13,9 +13,11 @@ import CertificationsSection from './components/CertificationsSection';
 import FreelancingSection from './components/FreelancingSection';
 import ContactDesk from './components/ContactDesk';
 import PageFooter from './components/PageFooter';
+import ResumeViewerModal from './components/ResumeViewerModal';
 
 function PortfolioShell() {
   const [ready, setReady] = useState(false);
+  const [resumeOpen, setResumeOpen] = useState(false);
   const { path } = useRouter();
   const reduce = useReducedMotion();
 
@@ -32,12 +34,16 @@ function PortfolioShell() {
       case '/':
         return (
           <>
-            <HeroWorld ready={ready} onExplore={handleExplore} />
+            <HeroWorld
+              ready={ready}
+              onExplore={handleExplore}
+              onOpenResume={() => setResumeOpen(true)}
+            />
             <HomeOverview />
           </>
         );
       case '/about':
-        return <WorkspaceAbout />;
+        return <WorkspaceAbout onOpenResume={() => setResumeOpen(true)} />;
       case '/skills':
         return <SkillsSection />;
       case '/projects':
@@ -82,6 +88,8 @@ function PortfolioShell() {
 
         <PageFooter />
       </div>
+
+      <ResumeViewerModal open={resumeOpen} onClose={() => setResumeOpen(false)} />
     </>
   );
 }
