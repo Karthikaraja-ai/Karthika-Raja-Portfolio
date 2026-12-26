@@ -7,7 +7,7 @@ interface StoryWorldSceneProps {
 
 /**
  * Full-bleed storybook landscape with drifting clouds, parallax mountains,
- * trees, wildflowers, a cozy cottage, and Karthika's character.
+ * trees, wildflowers, and a cozy cottage.
  */
 export default function StoryWorldScene({ onHouseClick }: StoryWorldSceneProps) {
   const ref = useRef<HTMLDivElement>(null);
