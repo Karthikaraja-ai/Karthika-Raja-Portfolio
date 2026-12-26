@@ -1,5 +1,4 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import Character from './Character';
 
 /**
  * Cozy indoor developer workspace illustration (inspired by the reference video's room):
@@ -82,10 +81,6 @@ export default function WorkspaceScene() {
         <line x1="248" y1="296" x2="290" y2="296" stroke="#1E2D4C" strokeWidth="5" strokeLinecap="round" />
       </svg>
 
-      {/* Character standing inside the workspace */}
-      <div className="workspace-character">
-        <Character pose="looking" />
-      </div>
     </div>
   );
 }
