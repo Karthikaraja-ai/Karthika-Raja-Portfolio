@@ -1,6 +1,5 @@
 import { motion, useScroll, useTransform, useReducedMotion } from 'framer-motion';
 import { useRef } from 'react';
-import Character from './Character';
 
 interface StoryWorldSceneProps {
   onHouseClick?: () => void;
@@ -188,10 +187,6 @@ export default function StoryWorldScene({ onHouseClick }: StoryWorldSceneProps) 
           </svg>
         </motion.button>
 
-        {/* Karthika standing in the meadow */}
-        <div className="world-character-wrap">
-          <Character pose="waving" className="world-character" />
-        </div>
       </motion.div>
     </div>
   );
