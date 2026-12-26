@@ -3109,3 +3109,30 @@ button {
     min-height: 360px;
   }
 }
+
+
+/* ───────── Kinetic hero typography ───────── */
+.hero-story-card__name--kinetic {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.22em;
+  row-gap: 0.02em;
+}
+
+.hero-name-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding: 0.04em 0 0.1em;
+  vertical-align: bottom;
+}
+
+.hero-name-word {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-name-word {
+    will-change: auto;
+  }
+}
