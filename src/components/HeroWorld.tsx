@@ -61,8 +61,34 @@ export default function HeroWorld({ ready, onExplore, onOpenResume }: HeroWorldP
             <span>Interactive AI/ML Engineer Story</span>
           </motion.div>
 
-          <motion.h1 className="hero-story-card__name" {...reveal(0.28)}>
-            {PROFILE.name}
+          <motion.h1
+            className="hero-story-card__name hero-story-card__name--kinetic"
+            aria-label={PROFILE.name}
+            initial="hidden"
+            animate={ready ? 'visible' : 'hidden'}
+            variants={{
+              hidden: {},
+              visible: { transition: { staggerChildren: 0.12, delayChildren: 0.28 } },
+            }}
+          >
+            {PROFILE.name.split(' ').map((word, index) => (
+              <span className="hero-name-mask" key={`${word}-${index}`}>
+                <motion.span
+                  className="hero-name-word"
+                  variants={{
+                    hidden: { y: '110%', opacity: 0, rotate: 3 },
+                    visible: {
+                      y: '0%',
+                      opacity: 1,
+                      rotate: 0,
+                      transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] },
+                    },
+                  }}
+                >
+                  {word}
+                </motion.span>
+              </span>
+            ))}
           </motion.h1>
 
           <motion.p className="hero-story-card__title" {...reveal(0.36)}>
